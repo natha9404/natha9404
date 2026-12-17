@@ -1,214 +1,251 @@
-<!--
-**natha9404/natha9404** is a ✨ special ✨ repository because this README.md
-appears on your GitHub profile.
--->
 
-<h1 align="center">👋 Hey, I'm Natha</h1>
+<h1 align="center">Hey, I'm Natha! 👋</h1>
 
 <div align="center">
   <img
-    src="https://github.com/natha9404/natha9404/blob/main/images/headerNB.png"
+    src="https://github.com/natha9404/natha9404/blob/main/images/headerNB.png?raw=true"
     alt="Natha's header"
     width="100%"
   />
 </div>
 
+<h3 align="center">
+  Software Engineer | GenAI & AI Platforms | Backend Architecture
+</h3>
+
 <p align="center">
-  <strong>Backend & Full Stack Engineer · Generative AI · RAG · MCP · Automation</strong>
+  Building reliable software, scalable platforms, and intelligent systems.
 </p>
 
 <p align="center">
-  Building AI-powered systems that work in the real world.
+  <a href="https://www.linkedin.com/in/natha9404/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:natha9404@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=natha9404&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=natha9404&label=Profile%20views&color=0e75b6&style=flat"
-    alt="Profile views"
-  />
+---
+
+## 👩‍💻 About Me
+
+I'm a Software Engineer based in Colombia 🇨🇴 with **8+ years of experience** designing, developing, and evolving backend and full-stack applications.
+
+I currently work at **Mercado Libre**, building enterprise-scale solutions at the intersection of software engineering and artificial intelligence.
+
+My professional journey has evolved from traditional backend development and technical leadership to **Generative AI, knowledge platforms, and intelligent software infrastructure**.
+
+I'm particularly passionate about:
+
+- 🧠 Generative AI, RAG, and LLM-powered applications.
+- 🔌 Model Context Protocol (MCP) and tool integration.
+- 🏗️ Software architecture and distributed systems.
+- ⚙️ Backend engineering with Python and Go.
+- 🔍 Knowledge retrieval and intelligent search.
+- 🛡️ Software quality, security, and observability.
+- 🤖 AI-assisted engineering and agentic workflows.
+
+I believe that great software is not just about making things work — it's about making them **reliable, maintainable, scalable, and meaningful**.
+
+---
+
+## 🚀 Engineering Impact
+
+Throughout my career, I've worked across AI platforms, financial services, healthcare, and real estate, solving complex technical and business challenges.
+
+| 🧠 AI & Knowledge Platforms | 🏗️ Backend & Architecture |
+| :--- | :--- |
+| Ownership of an enterprise MCP-based knowledge platform | High-volume data processing services |
+| RAG pipelines and knowledge retrieval | Microservices and distributed systems |
+| LLM integration and tool interoperability | Event-driven and extensible architectures |
+| Hybrid retrieval and vector search | REST APIs and service integrations |
+
+| 🛡️ Engineering Excellence | 🤝 Technical Leadership |
+| :--- | :--- |
+| Automated testing and quality assurance | End-to-end technical ownership |
+| Security hardening and input validation | Technical design and RFCs |
+| Production monitoring and observability | Code reviews and mentoring |
+| CI/CD and release management | Engineering standards and documentation |
+
+---
+
+## 💻 Technology Stack
+
+### 🧠 Generative AI & Intelligent Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LLM_Applications-412991?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Hybrid_Retrieval-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Vector_Search-059669?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Tool_Calling-DB2777?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AI_Automation-F59E0B?style=flat-square"/>
 </p>
 
-<hr>
+### ⚡ Languages & Backend
 
-<h2 align="center">👩‍💻 About Me</h2>
-
-<p align="center">
-  Software Engineer with <strong>8+ years of experience</strong> building backend
-  and full-stack applications, with a strong focus on
-  <strong>Python, APIs, distributed systems, and AI-powered products</strong>.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django_REST-A30000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"/>
 </p>
 
-<p align="center">
-  My current focus is on <strong>Generative AI, RAG, MCP, AI agents,
-  automation, and knowledge systems</strong>.
+### 🗄️ Databases, Search & Data
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white"/>
 </p>
 
-<p align="center">
-  I enjoy turning complex problems into reliable and maintainable software —
-  from architecture and APIs to testing, observability, security, deployment,
-  and documentation.
+### 🏗️ Architecture & Engineering
+
+<p>
+  <img src="https://img.shields.io/badge/Microservices-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Event_Driven_Architecture-7C3AED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Hexagonal_Architecture-059669?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Clean_Architecture-334155?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Command_Bus-DB2777?style=flat-square"/>
+  <img src="https://img.shields.io/badge/REST_APIs-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Design_Patterns-9333EA?style=flat-square"/>
 </p>
 
-<p align="center">
-  Outside of tech, I'm an <strong>animal lover 🐶🐱, sci-fi fan 📚,
-  and volleyball enthusiast 🏐</strong>.
+### ☁️ DevOps, Cloud & Observability
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
 </p>
 
-<hr>
+### 🧪 Testing & Software Quality
 
-<h2 align="center">🚀 What I Work With</h2>
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <h3>🧠 AI & Intelligent Systems</h3>
-      Generative AI & LLM applications<br>
-      Retrieval-Augmented Generation (RAG)<br>
-      Hybrid retrieval & vector search<br>
-      Model Context Protocol (MCP)<br>
-      AI agents & automation<br>
-      Knowledge platforms
-    </td>
-    <td align="center" width="50%">
-      <h3>⚙️ Backend & APIs</h3>
-      Python<br>
-      Go<br>
-      Django / Django REST Framework<br>
-      Flask<br>
-      FastAPI<br>
-      REST APIs<br>
-      Microservices & distributed systems
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h3>🗄️ Data & Infrastructure</h3>
-      PostgreSQL<br>
-      MySQL<br>
-      MongoDB<br>
-      BigQuery<br>
-      Elasticsearch<br>
-      Redis<br>
-      AWS / Google Cloud<br>
-      Docker
-    </td>
-    <td align="center" width="50%">
-      <h3>📊 Engineering</h3>
-      pytest<br>
-      CI/CD<br>
-      Git / GitHub / GitLab<br>
-      Jenkins / Argo CD<br>
-      OpenTelemetry<br>
-      Grafana / Kibana<br>
-      Secure software development
-    </td>
-  </tr>
-</table>
-
-<hr>
-
-<h2 align="center">💻 Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,typescript,javascript,django,flask,fastapi,angular,postgresql,mysql,mongodb,redis,docker,aws,gcp,git,github,gitlab"
-       alt="Tech Stack"
-  />
+<p>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Unit_Testing-059669?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Integration_Testing-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Code_Review-475569?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Secure_Development-DC2626?style=flat-square"/>
 </p>
 
-<hr>
+### 🎨 Full Stack Background
 
-<h2 align="center">🧠 Areas of Interest</h2>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</p>
+
+---
+
+## 🔭 Current Focus
+
+I'm currently exploring and deepening my expertise in:
+
+- Production-ready Generative AI architectures.
+- Agentic AI systems and intelligent orchestration.
+- MCP ecosystems and extensible AI tooling.
+- Advanced retrieval strategies and knowledge engineering.
+- Responsible, explainable, and human-centered AI.
+- Software architecture and engineering excellence.
+
+---
+
+## 🎓 Education
+
+- **Master's in Software Engineering and Computer Systems**  
+  Universidad Internacional de La Rioja (UNIR) — In progress.
+
+- **Systems Engineering**  
+  Universidad del Valle — Colombia.
+
+- **Software Quality & CMMI Certification**  
+  Universidad ICESI — Colombia.
+
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center">🤖</td>
-    <td>
-      <strong>Generative AI</strong><br>
-      Building practical AI-powered applications and agentic workflows.
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center">🔎</td>
-    <td>
-      <strong>RAG & Knowledge Systems</strong><br>
-      Ingestion, chunking, hybrid retrieval, vector search, and LLM synthesis.
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center">🔌</td>
-    <td>
-      <strong>MCP & AI Tooling</strong><br>
-      Connecting AI systems with real-world data, tools, and workflows.
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center">⚙️</td>
-    <td>
-      <strong>Backend Engineering</strong><br>
-      APIs, distributed systems, architecture, testing, observability, and automation.
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center">🧩</td>
-    <td>
-      <strong>Developer Experience</strong><br>
-      SDKs, documentation, testing infrastructure, and engineering productivity.
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<hr>
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=natha9404&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    height="165"
-    alt="GitHub Stats"
+    src="https://github-readme-stats.vercel.app/api?username=natha9404&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+    alt="GitHub statistics"
+    height="170"
   />
-
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=natha9404&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Top Languages"
+    alt="Most used languages"
+    height="170"
   />
-</p>
+</div>
 
-<hr>
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=natha9404&theme=tokyonight&hide_border=true"
+    alt="GitHub streak"
+  />
+</div>
 
-<h2 align="center">📫 Let's Connect</h2>
+---
+
+## 🌎 Beyond the Code
+
+When I'm not building software, you'll probably find me:
+
+- 🐾 Helping and caring for animals.
+- 📚 Reading science fiction.
+- 🎮 Playing video games.
+- 🏐 Enjoying volleyball.
+- 📷 Exploring photography.
+- 💡 Learning something new or experimenting with technology.
+
+I believe technology, curiosity, and empathy can make a meaningful difference in the world.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always happy to exchange ideas about software engineering, AI, architecture, and technology.
 
 <p align="center">
-
   <a href="https://www.linkedin.com/in/natha9404/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
+    <img src="https://img.shields.io/badge/Let's_connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-
-  &nbsp;
-
-  <a href="https://github.com/natha9404">
-    <img
-      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
+  <a href="mailto:natha9404@gmail.com">
+    <img src="https://img.shields.io/badge/Send_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-
 </p>
 
-<hr>
+---
 
 <p align="center">
-  <i>Always learning, building, and turning ideas into software.</i>
+  <i>Curiosity drives innovation. Engineering turns it into reality.</i>
+</p>
+
+<p align="center">
+  Made with 💜 by Natha
 </p>
