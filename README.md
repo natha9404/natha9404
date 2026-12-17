@@ -3,7 +3,7 @@
 
 <div align="center">
   <img
-    src="https://github.com/natha9404/natha9404/blob/main/images/headerNB.png?raw=true"
+    src="https://raw.githubusercontent.com/natha9404/natha9404/d3cb5596a810fc8ace1c8a816161efb3b8a12ee8/images/banner.svg"
     alt="Natha's header"
     width="100%"
   />
