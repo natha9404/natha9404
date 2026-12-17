@@ -1,6 +1,3 @@
-
-<h1 align="center">Hey, I'm Natha! 👋</h1>
-
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/natha9404/natha9404/d3cb5596a810fc8ace1c8a816161efb3b8a12ee8/images/banner.svg"
